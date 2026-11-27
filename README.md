@@ -225,4 +225,4 @@ Both auto-deploy on every push to `main`.
 
 ---
 
-*Built by Rushil Jain (BITS Pilani) — KVGAI Tech PS-I 2026*
+*Built by Rushil Jain (BITS Pilani) 
